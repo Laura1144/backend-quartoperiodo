@@ -1,0 +1,36 @@
+{
+  "name": "restaurant-ordering-system",
+  "version": "1.0.0",
+  "description": "Projeto da disciplina de Desenvolvimento de Backend do curso de engenheria de softwar, quarto período",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/server.js",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Laura1144/backend-quartoperiodo.git"
+  },
+  "keywords": [
+    "back",
+    "end",
+    "ts",
+    "api",
+    "restaurante",
+    "order"
+  ],
+  "author": "Laura Rosa",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Laura1144/backend-quartoperiodo/issues"
+  },
+  "homepage": "https://github.com/Laura1144/backend-quartoperiodo#readme",
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}
